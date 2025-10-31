@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ACollaguazo_Taller3_Semana3.Views.vContacto"
+             Title="vContacto">
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+
+            <!-- Estilo implícito Label -->
+            <Style TargetType="Label">
+                <Setter Property="TextColor" Value="#2C3E50" />
+                <Setter Property="FontSize" Value="16" />
+            </Style>
+
+            <!-- Estilo implícito Entry -->
+            <Style TargetType="Entry">
+                <Setter Property="BackgroundColor" Value="#ECF0F1" />
+                <Setter Property="TextColor" Value="#34495E" />
+                <Setter Property="FontSize" Value="14" />
+            </Style>
+
+            <!-- Estilo implícito Button -->
+            <Style TargetType="Button">
+                <Setter Property="CornerRadius" Value="10" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="FontSize" Value="16" />
+            </Style>
+
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Image Source="uisrael.jpg" HeightRequest="150" WidthRequest="250" HorizontalOptions="Center" Aspect="AspectFit" />
+
+            <Label Text="Tipo de Identificación:" />
+            <Picker x:Name="pkIdentificacion" Title="Seleccione un tipo">
+                <Picker.ItemsSource>
+                    <x:Array Type="{x:Type x:String}">
+                        <x:String>CI</x:String>
+                        <x:String>RUC</x:String>
+                        <x:String>Pasaporte</x:String>
+                    </x:Array>
+                </Picker.ItemsSource>
+            </Picker>
+
+            <Label Text="Identificación:" />
+            <Entry x:Name="txtIdentificacion" Placeholder="Ingrese la identificación" BackgroundColor="Black"/>
+
+            <Label Text="Nombres:" />
+            <Entry x:Name="txtNombres" Placeholder="Ingrese los nombres" BackgroundColor="Black" />
+
+            <Label Text="Apellidos:" />
+            <Entry x:Name="txtApellidos" Placeholder="Ingrese los apellidos" BackgroundColor="Black"/>
+
+            <Label Text="Fecha de Nacimiento:" />
+            <DatePicker x:Name="dpFecha" />
+
+            <Label Text="Correo:" />
+            <Entry x:Name="txtCorreo" Keyboard="Email" Placeholder="Ingrese su correo" BackgroundColor="Black" />
+
+            <Label Text="Salario:" />
+            <Entry x:Name="txtSalario" Keyboard="Numeric" Placeholder="Ingrese el salario" BackgroundColor="Black" />
+
+            <Button Text="Guardar"
+                    BackgroundColor="#27AE60"
+                    TextColor="White"
+                    Clicked="Button_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

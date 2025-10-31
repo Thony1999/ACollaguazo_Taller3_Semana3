@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ACollaguazo_Taller3_Semana3.Views.vResultado"
+             Title="vResultado">
+
+    <ContentPage.Resources>
+        <ResourceDictionary>
+
+            <!-- Estilo explícito Label títulos -->
+            <Style x:Key="TituloLabel" TargetType="Label">
+                <Setter Property="FontSize" Value="22" />
+                <Setter Property="FontAttributes" Value="Bold" />
+                <Setter Property="TextColor" Value="#1F618D" />
+                <Setter Property="HorizontalOptions" Value="Center" />
+            </Style>
+
+            <!-- Estilo explícito Label datos -->
+            <Style x:Key="DatoLabel" TargetType="Label">
+                <Setter Property="FontSize" Value="16" />
+                <Setter Property="TextColor" Value="#2C3E50" />
+            </Style>
+
+            <!-- Estilo explícito Button -->
+            <Style x:Key="BotonExportar" TargetType="Button">
+                <Setter Property="BackgroundColor" Value="#2980B9" />
+                <Setter Property="TextColor" Value="White" />
+                <Setter Property="FontAttributes" Value="Bold" />
+            </Style>
+
+        </ResourceDictionary>
+    </ContentPage.Resources>
+
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="15">
+
+            <Label Text="Datos Ingresados" Style="{StaticResource TituloLabel}" />
+
+            <Label x:Name="lblTipo" Style="{StaticResource DatoLabel}" />
+            <Label x:Name="lblIdentificacion" Style="{StaticResource DatoLabel}" />
+            <Label x:Name="lblNombres" Style="{StaticResource DatoLabel}" />
+            <Label x:Name="lblApellidos" Style="{StaticResource DatoLabel}" />
+            <Label x:Name="lblFecha" Style="{StaticResource DatoLabel}" />
+            <Label x:Name="lblCorreo" Style="{StaticResource DatoLabel}" />
+            <Label x:Name="lblSalario" Style="{StaticResource DatoLabel}" />
+            <Label x:Name="lblIess" Style="{StaticResource DatoLabel}" TextColor="Green" />
+
+            <Button Text="Exportar a TXT"
+                    Style="{StaticResource BotonExportar}"
+                    Clicked="Button_Clicked" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
+    
